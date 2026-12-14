@@ -1,0 +1,60 @@
+/* Custom subtle scrollbar hiding for horizontal dock */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* Subtle organic noise texture overlay */
+        .bg-noise {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.028'/%3E%3C/svg%3E");
+        }
+
+        /* Squircle continuous curvature feel */
+        .squircle {
+            border-radius: 23.5%;
+        }
+
+        /* Edge fade masks for horizontal scroll container */
+        .scroll-fade-mask {
+            mask-image: linear-gradient(to right, transparent 0%, black 3%, black 95%, transparent 100%);
+            -webkit-mask-image: linear-gradient(to right, transparent 0%, black 3%, black 95%, transparent 100%);
+        }
+
+        /* Smooth icon spring transition */
+        .app-icon-card {
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .app-icon-card:hover {
+            transform: translateY(-6px) scale(1.03);
+        }
+        .app-icon-card.active-app {
+            transform: translateY(-6px) scale(1.04);
+        }
+
+        /* Ambient mesh animation */
+        @keyframes floatSlow {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            50% { transform: translate(2%, 3%) scale(1.03); }
+        }
+        .ambient-blob {
+            animation: floatSlow 18s ease-in-out infinite;
+        }
+
+/* Contact details popover */
+#contactPopover { transform-origin: bottom right; }
+#contactPopover.hidden { display: none; }
+#contactPopover:not(.hidden) { animation: popoverIn 180ms cubic-bezier(.2,.8,.2,1) both; }
+@keyframes popoverIn {
+    from { opacity: 0; transform: translateY(7px) scale(.98); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Keep app icons crisp and contained, regardless of their source dimensions. */
+.app-icon-image { width: 2.25rem; height: 2.25rem; object-fit: contain; }
+@media (min-width: 640px) {
+    .app-icon-image { width: 2.5rem; height: 2.5rem; }
+}
+
