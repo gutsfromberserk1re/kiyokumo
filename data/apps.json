@@ -1,163 +1,21 @@
 [
   {
-    "id": "harmony",
-    "name": "Harmony",
-    "version": "v2.4",
-    "tagline": "Lossless Native Music Player",
+    "id": "Celo",
+    "name": "Celo",
+    "version": "v0.6",
+    "tagline": "Messaging app",
     "platforms": [
       "macOS",
       "iOS"
     ],
     "status": "Released · Universal Binary",
     "gradient": "from-rose-500 via-pink-500 to-orange-400",
-    "image": "app/harmony.svg",
-    "description": "A distraction-free lossless music player engineered for local FLAC/ALAC libraries, bit-perfect audio routing, and instant keyboard control.",
-    "longDescription": "Harmony strips away algorithmic feeds and streaming bloat to put your personal music collection back at the center. Built with a custom low-latency audio engine and tactile waveform scrubbing.",
+    "image": "app/document.svg",
+    "description": "Celo is a completely lightweight messaging app",
+    "longDescription": "Celo is a completely lightweight messaging app built to respect your privacy and personal data.",
     "highlights": [
-      "Bit-perfect DAC output & 10-band parametric EQ",
-      "Instant fuzzy search across 100,000+ local tracks",
-      "Fluid album-art ambient theming & mini-player mode"
+      "Secure messaging. No telemetry or any kind of data collection",
+      "Lightweight. Rust backend kotlin to draw the ui",
+    
     ]
-  },
-  {
-    "id": "wiper",
-    "name": "Wiper IDE",
-    "version": "v1.8",
-    "tagline": "Zero-Bloat Python & Scripting IDE",
-    "platforms": [
-      "macOS",
-      "Linux",
-      "Windows"
-    ],
-    "status": "Released · v1.8 Stable",
-    "gradient": "from-slate-800 via-zinc-900 to-neutral-950",
-    "image": "app/wiper.svg",
-    "description": "An ultra-fast, lightweight Python environment with instant virtual-env isolation, inline REPL evaluation, and zero configuration.",
-    "longDescription": "Designed for rapid prototyping, data exploration, and clean scripting without waiting ten seconds for heavy language servers to index.",
-    "highlights": [
-      "Sub-60ms cold launch with native GPU text rendering",
-      "Automatic uv / venv detection and one-click package sandboxing",
-      "Inline variable inspection and clean distraction-free canvas"
-    ]
-  },
-  {
-    "id": "vaultek",
-    "name": "Vaultek",
-    "version": "v3.0",
-    "tagline": "Zero-Knowledge Encrypted Vault",
-    "platforms": [
-      "macOS",
-      "iOS",
-      "Web"
-    ],
-    "status": "Released · Audited",
-    "gradient": "from-indigo-600 via-blue-600 to-cyan-500",
-    "image": "app/vaultek.svg",
-    "description": "Local-first cryptographic storage for passkeys, recovery seeds, and sensitive documents protected by hardware Secure Enclave.",
-    "longDescription": "Vaultek keeps your most critical credentials encrypted at rest using XChaCha20-Poly1305, syncing seamlessly over peer-to-peer or iCloud without ever touching third-party servers.",
-    "highlights": [
-      "Hardware biometric unlock via Touch ID & Face ID",
-      "Audited XChaCha20-Poly1305 + Argon2id cryptography",
-      "Encrypted file attachments & automatic clipboard scrubbing"
-    ]
-  },
-  {
-    "id": "quicknote",
-    "name": "Quick Note",
-    "version": "v1.5",
-    "tagline": "Frutiger Aero Scratchpad & Notes",
-    "platforms": [
-      "macOS",
-      "Web"
-    ],
-    "status": "Released · Freeware",
-    "gradient": "from-sky-400 via-teal-400 to-emerald-400",
-    "image": "app/quicknote.svg",
-    "description": "A luminous, translucent scratchpad inspired by classic Frutiger Aero tactility—built for fleeting thoughts, Markdown, and instant capture.",
-    "longDescription": "Summoned globally with a single shortcut, Quick Note pairs nostalgic glossy glass aesthetics with crisp modern Markdown export and local plain-text storage.",
-    "highlights": [
-      "Global hotkey summon over any full-screen workspace",
-      "Tactile translucent glass cards with subtle acoustic feedback",
-      "100% plain-text .md folder sync with zero lock-in"
-    ]
-  },
-  {
-    "id": "lumina",
-    "name": "Lumina",
-    "version": "v2.1",
-    "tagline": "Non-Destructive RAW Photo Studio",
-    "platforms": [
-      "macOS",
-      "iPadOS"
-    ],
-    "status": "Released · Metal Accelerated",
-    "gradient": "from-amber-400 via-orange-500 to-rose-500",
-    "image": "app/lumina.svg",
-    "description": "Color-accurate RAW photo editing powered by Metal shaders, film emulation curves, and instant batch grading without catalog bloat.",
-    "longDescription": "Edit directly from your folders without importing into proprietary databases. Lumina delivers real-time 16-bit color grading and custom halation profiles.",
-    "highlights": [
-      "Real-time Metal GPU pipeline for 60MP+ RAW files",
-      "Precision color wheels, tone curves & analog film grain",
-      "Folder-based workflow with non-destructive sidecar files"
-    ]
-  },
-  {
-    "id": "walod",
-    "name": "Walod",
-    "version": "v1.4",
-    "tagline": "Vector Offline Maps & Wayfinding",
-    "platforms": [
-      "iOS",
-      "Android"
-    ],
-    "status": "Released · Offline First",
-    "gradient": "from-emerald-500 via-green-600 to-teal-700",
-    "image": "app/walod.svg",
-    "description": "Ultra-compact offline vector maps, topographic elevation contours, and privacy-respecting turn-by-turn navigation anywhere on Earth.",
-    "longDescription": "Built for travelers, hikers, and off-grid exploration. Download entire regions in megabytes with crisp 120fps vector rendering and zero location tracking.",
-    "highlights": [
-      "Compact regional vector packs with contour lines",
-      "Zero telemetry, zero accounts, 100% on-device routing",
-      "GPX track recording & offline POI search"
-    ]
-  },
-  {
-    "id": "kumo-clip",
-    "name": "Kumo Clip",
-    "version": "v1.1",
-    "tagline": "Ephemeral Clipboard & Pasteboard",
-    "platforms": [
-      "macOS"
-    ],
-    "status": "Studio Utility",
-    "gradient": "from-violet-500 via-purple-600 to-indigo-700",
-    "image": "app/kumo-clip.svg",
-    "description": "A featherweight clipboard manager that remembers text, color hex codes, and screenshots with instant OCR search.",
-    "longDescription": "Lives quietly in your menu bar, indexing copied snippets locally so you can recall anything you copied days ago in milliseconds.",
-    "highlights": [
-      "Instant visual preview for colors, links, and code blocks",
-      "Built-in on-device OCR for copied images",
-      "Automatic exclusion rules for password managers"
-    ]
-  },
-  {
-    "id": "sora-timer",
-    "name": "Sora",
-    "version": "Beta",
-    "tagline": "Ambient Focus & Pomodoro Clock",
-    "platforms": [
-      "macOS",
-      "iOS"
-    ],
-    "status": "Public Beta",
-    "gradient": "from-cyan-500 via-sky-500 to-blue-600",
-    "image": "app/sora-timer.svg",
-    "description": "Minimalist time-blocking and procedural rain/wind soundscapes synthesized in real time for deep work sessions.",
-    "longDescription": "Sora pairs a calm typographic countdown timer with generative WebAudio/CoreAudio ambient textures—no looping MP3s required.",
-    "highlights": [
-      "Procedural brown noise & rain synthesizer",
-      "Subtle menu-bar progress ring without intrusive popups",
-      "Daily focus session reflection log"
-    ]
-  }
-]
+  
