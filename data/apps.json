@@ -6,7 +6,8 @@
     "tagline": "Messaging app",
     "platforms": [
       "macOS",
-      "iOS"
+      "Windows",
+      "Android"
     ],
     "status": "Released · Universal Binary",
     "gradient": "from-rose-500 via-pink-500 to-orange-400",
@@ -15,7 +16,7 @@
     "longDescription": "Celo is a completely lightweight messaging app built to respect your privacy and personal data.",
     "highlights": [
       "Secure messaging. No telemetry or any kind of data collection",
-      "Lightweight. Rust backend kotlin to draw the ui",
-    
+      "Lightweight. Rust backend kotlin to draw the ui"
     ]
-  
+  }
+]
